@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mustapha Abdulsalam — Frontend Developer & UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="noise"></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-logo">MA<span>.</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#work" class="mobile-link">Work</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">DESIGN</div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="line" data-delay="0">Mustapha</span>
+        <span class="line accent" data-delay="100">Abdulsalam</span>
+      </h1>
+      <p class="hero-role">Frontend Developer <em>&</em> UI/UX Designer</p>
+      <p class="hero-sub">Building elegant digital products from Dutse, Nigeria — where design meets code.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" data-target="2">0</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-target="10">0</span>
+        <span class="stat-label">Projects Delivered</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-target="3">0</span>
+        <span class="stat-label">Sectors Served</span>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">— Who I Am</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Designer. Developer.<br><em>Problem Solver.</em></h2>
+          <p class="about-text">
+            I'm a passionate mid-level frontend developer and UI/UX designer with a rare blend of creative vision and technical execution. Currently driving innovation as <strong>Assistant CTO at Sardauna Tech Lab</strong> and running my own creative studio <strong>Sabeer-Verse</strong>.
+          </p>
+          <p class="about-text">
+            I bridge the gap between how things look and how they work — crafting interfaces that are not just beautiful, but purposeful and scalable.
+          </p>
+          <div class="about-info">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-val">Dutse, Jigawa State, Nigeria</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Education</span>
+              <span class="info-val">B.Sc. IT — Federal University Dutse (2028)</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Languages</span>
+              <span class="info-val">English (B2) · Hausa (Native)</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="about-card">
+            <div class="card-icon">🚀</div>
+            <h3>Startup Leader</h3>
+            <p>Founded Sabeer-Verse and co-lead Sardauna Tech Lab as Assistant CTO.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">🎨</div>
+            <h3>Design-First</h3>
+            <p>Every project starts with deep UX thinking and visual storytelling before a single line of code.</p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">💡</div>
+            <h3>Full Spectrum</h3>
+            <p>From Figma prototype to live frontend — I own the entire creative-technical pipeline.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="section-label">— Experience</div>
+      <h2 class="section-title">Where I've <em>Made an Impact</em></h2>
+      <div class="timeline">
+        <div class="timeline-item" data-index="0">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3>Assistant Chief Technology Officer</h3>
+                <span class="tl-company">Sardauna Tech Lab · Nigeria</span>
+              </div>
+              <span class="tl-date">Jan 2025 — Present</span>
+            </div>
+            <ul class="tl-list">
+              <li>Co-lead technical strategy and product direction across all lab products</li>
+              <li>Oversee frontend workflows, design systems, and UI/UX standards</li>
+              <li>Mentor junior developers and designers in continuous growth</li>
+              <li>Evaluate emerging technologies to maintain competitive advantage</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-index="1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3>Founder & Lead Designer / Developer</h3>
+                <span class="tl-company">Sabeer-Verse · Nigeria (Remote)</span>
+              </div>
+              <span class="tl-date">Jan 2024 — Present</span>
+            </div>
+            <ul class="tl-list">
+              <li>Founded and bootstrapped a creative technology startup</li>
+              <li>Led end-to-end product development from concept to deployment</li>
+              <li>Delivered digital solutions across healthcare, tech, and lifestyle sectors</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item" data-index="2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3>Personal Relationship Manager</h3>
+                <span class="tl-company">Moniepoint MFB · Dutse, Jigawa State</span>
+              </div>
+              <span class="tl-date">Mar 2023 — Dec 2024</span>
+            </div>
+            <ul class="tl-list">
+              <li>Managed a portfolio of personal and business clients</li>
+              <li>Provided tailored financial advisory services</li>
+              <li>Consistently exceeded monthly acquisition targets</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-label">— Projects</div>
+      <h2 class="section-title">Selected <em>Work</em></h2>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <div class="project-img">
+            <div class="project-mockup medionix">
+              <div class="mock-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mock-body">
+                <div class="mock-sidebar">
+                  <div class="mock-nav-item active"></div>
+                  <div class="mock-nav-item"></div>
+                  <div class="mock-nav-item"></div>
+                  <div class="mock-nav-item"></div>
+                </div>
+                <div class="mock-main">
+                  <div class="mock-card"></div>
+                  <div class="mock-card small"></div>
+                  <div class="mock-card small"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">UI/UX Design</span>
+            <h3>Medionix Healthcare OS</h3>
+            <p>Complete UI/UX design for a healthcare operating system — streamlining patient management, clinical workflows, and administrative operations.</p>
+            <div class="project-tools">
+              <span>Figma</span>
+              <span>Magic Patterns</span>
+              <span>Canva</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-mockup startup">
+              <div class="mock-hero-text">SV</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Startup</span>
+            <h3>Sabeer-Verse Studio</h3>
+            <p>Bootstrapped a creative tech studio delivering design-driven digital products to clients across multiple sectors.</p>
+            <div class="project-tools">
+              <span>HTML/CSS</span>
+              <span>JavaScript</span>
+              <span>Figma</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-mockup network">
+              <div class="network-dots">
+                <div class="nd"></div>
+                <div class="nd"></div>
+                <div class="nd"></div>
+                <div class="nd"></div>
+                <div class="nd center"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Security</span>
+            <h3>Network Scanning & Enumeration</h3>
+            <p>Certified in Nmap for network security scanning and enumeration — applying knowledge to secure product infrastructure.</p>
+            <div class="project-tools">
+              <span>Nmap</span>
+              <span>Security</span>
+              <span>Udemy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-label">— Capabilities</div>
+      <h2 class="section-title">What I <em>Bring to the Table</em></h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Frontend Development</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>HTML & CSS</span>
+              <div class="bar"><div class="bar-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>JavaScript</span>
+              <div class="bar"><div class="bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Responsive Design</span>
+              <div class="bar"><div class="bar-fill" data-width="90"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Design</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>UI/UX Design</span>
+              <div class="bar"><div class="bar-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Figma & Prototyping</span>
+              <div class="bar"><div class="bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Graphic Design</span>
+              <div class="bar"><div class="bar-fill" data-width="82"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Tools & Others</h4>
+          <div class="skill-tags">
+            <span>Canva</span>
+            <span>Magic Patterns</span>
+            <span>Content Creation</span>
+            <span>Nmap</span>
+            <span>Blockchain</span>
+            <span>Git</span>
+            <span>Figma</span>
+            <span>Product Strategy</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="certs" id="certs">
+    <div class="container">
+      <div class="section-label">— Certifications</div>
+      <h2 class="section-title">Credentials & <em>Learning</em></h2>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon">🛡️</div>
+          <div class="cert-body">
+            <h3>Nmap for Network Scanning</h3>
+            <p>Network Security & Enumeration</p>
+            <span class="cert-source">Udemy · 2024</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">⛓️</div>
+          <div class="cert-body">
+            <h3>Blockchain Technology</h3>
+            <p>Blockchain Fundamentals & Decentralised Applications</p>
+            <span class="cert-source">BlockDAG · 2024</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">— Get In Touch</div>
+      <h2 class="contact-title">Let's Build<br><em>Something Great</em></h2>
+      <p class="contact-sub">Open to freelance projects, full-time roles, and exciting collaborations.</p>
+      <div class="contact-links">
+        <a href="mailto:mustaphaabdulsalam1666@gmail.com" class="contact-item">
+          <span class="contact-icon">✉</span>
+          <div>
+            <span class="contact-type">Email</span>
+            <span class="contact-val">mustaphaabdulsalam1666@gmail.com</span>
+          </div>
+        </a>
+        <a href="tel:+2349070748980" class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <span class="contact-type">Phone</span>
+            <span class="contact-val">+234 907 074 8980</span>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/@masabeer" target="_blank" class="contact-item">
+          <span class="contact-icon">in</span>
+          <div>
+            <span class="contact-type">LinkedIn</span>
+            <span class="contact-val">linkedin.com/in/@masabeer</span>
+          </div>
+        </a>
+        <a href="https://sabeerhub.github.io/Sabeerportfolio" target="_blank" class="contact-item">
+          <span class="contact-icon">🌐</span>
+          <div>
+            <span class="contact-type">Portfolio</span>
+            <span class="contact-val">sabeerhub.github.io/Sabeerportfolio</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">MA<em>.</em></span>
+      <span class="footer-copy">© 2025 Mustapha Abdulsalam. All rights reserved.</span>
+      <span class="footer-made">Designed & Built with ❤️</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
